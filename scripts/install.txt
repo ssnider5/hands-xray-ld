@@ -1,0 +1,11 @@
+torch>=2.2
+torchvision
+accelerate
+transformers>=4.44
+diffusers>=0.30
+safetensors
+opencv-python
+pandas
+numpy
+scikit-image
+tqdm
